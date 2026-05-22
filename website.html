@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id-ID">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>NASA - National Aeronautics and Space Administration</title>
+    <meta name="description" content="Situs asli Pendaftaran astronot NASA ayo tantang dirimu bertugas di luar angkasa">
+    
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        header {
+            background: #000000;
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+        .logo-nasa {
+            width: 100px;
+            height: auto;
+            margin-bottom: 10px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background: white;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        .img-fluid {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        /* --- BAGIAN ABOUT ME --- */
+        .about-me-section {
+            background-color: #0b3d91;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .about-me-section img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            border: 3px solid #fc3d21;
+            object-fit: cover;
+        }
+        .about-me-text h3 {
+            margin: 0;
+            color: #fc3d21;
+        }
+        .about-me-text p {
+            margin: 5px 0 0;
+            font-size: 0.9rem;
+        }
+        /* ---------------------- */
+
+        .btn-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .btn-nasa {
+            background-color: #0b3d91;
+            color: white;
+            padding: 15px 35px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            text-transform: uppercase;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        }
+        .btn-nasa:hover {
+            background-color: #fc3d21;
+            transform: translateY(-2px);
+        }
+
+        #registration-form {
+            display: none;
+            background: #f9f9f9;
+            padding: 25px;
+            border-radius: 8px;
+            border-left: 5px solid #0b3d91;
+            margin-top: 20px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        .btn-submit {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 1rem;
+        }
+        .btn-submit:hover {
+            background-color: #218838;
+        }
+
+        .ad-placeholder {
+            background: #f0f0f0;
+            border: 1px dashed #ccc;
+            text-align: center;
+            padding: 20px;
+            margin: 20px 0;
+            color: #999;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.8rem;
+            color: #777;
+        }
+
+        /* Responsif untuk About Me di HP */
+        @media (max-width: 600px) {
+            .about-me-section {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png" alt="Logo NASA" class="logo-nasa">
+        <h1>Program Rekrutmen Astronot 2026</h1>
+    </header>
+
+    <div class="container">
+        <div id="billboard" class="ad-placeholder">
+            [Slot Iklan Billboard - 970x250]
+        </div>
+
+        <article>
+            <h2>Jadilah Bagian dari Sejarah</h2>
+            <img src="astronot.png" alt="Ilustrasi Astronot" class="img-fluid">
+            <p>Apakah Anda memiliki keberanian untuk melintasi batas atmosfer? NASA membuka kesempatan bagi putra-putri terbaik dunia untuk bergabung dalam misi eksplorasi luar angkasa terbaru.</p>
+        </article>
+
+        <section class="about-me-section">
+            <img src="alfath.png" alt="Foto Profil Kukuh"> <div class="about-me-text">
+                <h3>Tentang Pengembang Sistem</h3>
+                <p>Halo! Saya Muhammad ALFATH Arfa., saya adalah pengembang di balik sistem rekrutmen digital ini. Berdedikasi untuk menciptakan pengalaman web yang mulus bagi calon penjelajah masa depan.</p>
+            </div>
+        </section>
+
+        <div class="btn-container">
+            <button class="btn-nasa" id="showFormBtn">Mulai Pendaftaran Anda </button>
+        </div>
+
+        <div id="registration-form">
+            <h3>Formulir Kandidat Astronot</h3>
+            <form id="nasaForm">
+                <div class="form-group">
+                    <label>Nama Lengkap</label>
+                    <input type="text" placeholder="Masukkan nama sesuai paspor" required>
+                </div>
+                <div class="form-group">
+                    <label>Email Instansi/Pribadi</label>
+                    <input type="email" placeholder="contoh@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Bidang Keahlian</label>
+                    <select required>
+                        <option value="">-- Pilih Bidang --</option>
+                        <option value="pilot">Pilot / Penerbangan</option>
+                        <option value="engineering">Teknik (Engineering)</option>
+                        <option value="science">Sains / Biologi / Fisika</option>
+                        <option value="medical">Medis</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Motivasi Singkat</label>
+                    <textarea rows="4" placeholder="Mengapa Anda ingin ke luar angkasa?"></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Kirim Data Pendaftaran</button>
+            </form>
+        </div>
+
+        <div class="status-box" style="margin-top: 30px; border-top: 1px solid #eee; padding-top: 10px;">
+            <p><strong>Status Sistem jQuery: <span id="jq-status" style="color: blue;"></span></strong></p>
+            <ul id="status-list" style="list-style: none; padding: 0;">
+                <li>🚀 Server Pendaftaran: <span style="color: green;">Online</span></li>
+                <li>🛠️ Instagram: @nasa</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 National Aeronautics and Space Administration.
+    </footer>
+
+    <script>
+        $(document).ready(function() {
+            // Indikator jQuery berfungsi
+            $('#jq-status').text('Aktif');
+
+            // Toggle form pendaftaran
+            $('#showFormBtn').click(function() {
+                $('#registration-form').slideToggle('slow');
+                
+                if($(this).text() === "Mulai Pendaftaran Anda Sekarang") {
+                    $(this).text("Tutup Formulir");
+                } else {
+                    $(this).text("Mulai Pendaftaran Anda");
+                }
+            });
+
+            // Submit form event
+            $('#nasaForm').submit(function(e) {
+                e.preventDefault();
+                alert('Data Anda telah terkirim ke pusat data NASA. Harap tunggu konfirmasi melalui email.');
+                $(this)[0].reset();
+                $('#registration-form').slideUp();
+                $('#showFormBtn').text("Mulai Pendaftaran Anda");
+            });
+        });
+    </script>
+
+</body>
+</html>
